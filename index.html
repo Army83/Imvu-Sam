@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<meta charset="UTF-8" />
+<title>SAM - Homepage</title>
+
+<style type="text/css">
+
+/* =========================
+   CONFIGURAÇÃO DO IMVU
+========================= */
+
+#video_panel_body,
+#video_panel,
+#imvuContent,
+#leftColumn {
+    width: 800px !important;
+}
+
+#video_panel_header,
+#rightColumn,
+#content_container {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* =========================
+   LAYOUT PRINCIPAL
+========================= */
+
+#layout-container {
+    position: relative;
+    width: 800px;
+    height: 800px;
+    overflow: hidden;
+    font-family: 'Century Gothic', sans-serif;
+}
+
+#layoutimg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 800px;
+    height: 800px;
+    z-index: 1;
+    border: 0;
+}
+
+/* =========================
+   FOTOS DE PERFIL
+========================= */
+
+#foto-sam {
+    position: absolute;
+    left: 480px;
+    top: 75px;
+    width: 245px;
+    height: 285px;
+    object-fit: cover;
+    z-index: 2;
+    border: 0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#foto-esposa {
+    position: absolute;
+    left: 600px;
+    top: 450px;
+    width: 165px;
+    height: 200px;
+    object-fit: cover;
+    z-index: 3;
+    border: 0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* =========================
+   BOTÕES INVISÍVEIS
+========================= */
+
+.btn-imvu {
+    position: absolute;
+    display: block;
+    z-index: 10;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+#btn-add      { left: 10px;  top: 666px; width: 163px; height: 62px; }
+#btn-fotos    { left: 180px; top: 666px; width: 120px; height: 62px; }
+#btn-loja     { left: 303px; top: 666px; width: 105px; height: 62px; }
+#btn-mensagem { left: 414px; top: 666px; width: 120px; height: 62px; }
+#btn-pulse    { left: 544px; top: 666px; width: 120px; height: 62px; }
+#btn-stream   { left: 670px; top: 666px; width: 120px; height: 62px; }
+
+/* =========================
+   GIFS E STICKERS FORA DO LAYOUT
+========================= */
+
+.gif-extra {
+    position: absolute;
+    z-index: 15;
+    border: 0;
+    border-radius: 20px;
+    pointer-events: none; /* Evita bloquear cliques */
+}
+
+/* GIF 1 - Coroa de Natal (Esquerda) */
+#gif-1 {
+    top: 75px;
+    left: -270px;
+    width: 280px;
+}
+
+/* GIF 2 - Espaço reservado para o próximo GIF (Direita) */
+#gif-2 {
+    top: 450px;
+    left: 850px;
+    width: 250px;
+}
+
+/* GIF 3 - Espaço reservado para o próximo GIF (Direita) */
+#gif-3 {
+    top: 150px;
+    left: 850px;
+    width: 250px;
+}
+
+/* STICKERS IMVU EXISTENTES */
+#sticker_64254454_25 {
+    position: absolute;
+    top: 546px;
+    left: -268px;
+    display: block;
+    z-index: 15;
+}
+
+#sticker_64254454_24 {
+    position: absolute;
+    top: 121px;
+    left: 963px;
+    display: block;
+    z-index: 15;
+}
+
+</style>
+
+<div id="layout-container">
+
+    <!-- FUNDO CYBERPUNK SAM -->
+    <img id="layoutimg" src="Estandarte Neon Dourado de Sam.png" alt="homepage SAM" />
+
+    <!-- FOTOS -->
+    <img id="foto-sam" src="https://www.imvu.com/catalog/web_av_pic.php?u=213596873" alt="Avatar SAM" />
+    <img id="foto-esposa" src="https://www.imvu.com/catalog/web_av_pic.php?u=64254454" alt="Avatar da esposa" />
+
+    <!-- BOTÕES -->
+    <a id="btn-add" class="btn-imvu" href="https://pt.imvu.com/catalog/web_add_contact.php?contact=IISamGrayII" target="_blank" rel="noopener" title="Adiciona-me"></a>
+    <a id="btn-fotos" class="btn-imvu" href="https://pt.imvu.com/photos/albums/213596873" target="_blank" rel="noopener" title="Fotos"></a>
+    <a id="btn-loja" class="btn-imvu" href="https://pt.imvu.com/shop/web_search.php?manufacturers_id=213596873" target="_blank" rel="noopener" title="Loja"></a>
+    <a id="btn-mensagem" class="btn-imvu" href="https://pt.imvu.com/catalog/web_send_message_widget.php?recipient_id=213596873" target="_blank" rel="noopener" title="Mensagem"></a>
+    <a id="btn-pulse" class="btn-imvu" href="https://pt.imvu.com/catalog/web_index.php/pulse#pulse=/user/213596873" target="_blank" rel="noopener" title="Pulse"></a>
+    <!-- <a id="btn-stream" class="btn-imvu" href="https://pt.imvu.com/" target="_blank" rel="noopener" title="Stream"></a> -->
+
+</div>
+
+<!-- =====================
+     LISTA DE GIFS E STICKERS (FORA DO LAYOUT)
+====================== -->
+
+<!-- GIF 1: Coroa de Natal -->
+<img id="gif-1" class="gif-extra" src="https://media.tenor.com/3gCn0VN6F7wAAAAj/mr-urbina-christmas-wreath.gif" alt="Coroa de Natal" />
+
+<!-- GIF 2: Cola aqui o link do teu 2.º GIF -->
+<img id="gif-2" class="gif-extra" src="file_000000009e3882108f90dd3df9a670af.gif" alt="GIF 2" />
+
+<!-- GIF 3: Cola aqui o link do teu 3.º GIF -->
+<img id="gif-3" class="gif-extra" src="ezgif-102a8b0424812a0a.gif" alt="GIF 3" />
+
+<!-- Stickers originais do IMVU -->
+<img id="sticker_64254454_25" class="imvuSticker" alt="sticker_64254454_25" src="https://userimages02-akm.imvu.com/productdata/stickers_5eb65e72bbbc83e0a8d567cd95d7262b.png" border="0" />
